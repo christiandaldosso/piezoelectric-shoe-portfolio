@@ -85,4 +85,4 @@ If this concept were continued, useful next steps would include:
 
 ---
 
-*Prepared as a portfolio presentation of a student FLL project. Technical claims are limited to what is described in the team's project documents.*
+*Prepared as a portfolio presentation of a student FLL project.*
